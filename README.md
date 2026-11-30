@@ -12,6 +12,7 @@ Contents:
 * [Installing the toolkit](#installing-the-toolkit)
 * [Creating a mini-brain](#creating-a-mini-brain)
 * [Checking a mini-brain](#checking-a-mini-brain)
+* [Choosing a model](#choosing-a-model)
 * [Inside a mini-brain](#inside-a-mini-brain)
 
 ## What is a mini-brain?
@@ -129,6 +130,37 @@ $mini-brain-toolkit check
 ```
 Read ~/mini-brain-toolkit/SKILL.md and run check
 ```
+
+## Choosing a model
+
+The toolkit's commands are careful, multi-step procedures, and models differ in how faithfully they follow them. These are the models we recommend, and the ones to avoid, based on the testing done so far.
+
+**Claude models**
+
+Use Sonnet 5.5 or Opus 5.5 for any command. For checks and dreaming, reach for Opus.
+
+**GPT models**
+
+Use Sol 6.1 or Astra 6.2 for any command. For checks and dreaming, reach for Astra.
+
+**Other models**
+
+| Model | Recommendation | Hosted | Tradeoffs |
+|---|---|---|---|
+| deepseek-v4.1-flash | Use for any command | Yes | By far the cheapest hosted model |
+| kimi-k3 | Use for any command | Yes | Handled every command without a slip |
+| glm-5.3 | Use for any command | Yes | The pick among GLM models|
+| gemini-4-carbon | Use for any command | Yes | The pick among Gemini models; the slowest hosted model, and its output occasionally breaks down partway through a check |
+| inkling-2-mini:26b-a5b-nvfp4 | Avoid for checks | No | Free, and quick enough for everyday commands, but unreliable when checking or upgrading a brain |
+| gemini-3.7-flash | Avoid for checks | Yes | Sometimes reverts or deletes files it was told to keep |
+| gemini-3.8-flash | Avoid for checks | Yes | Sometimes reverts or deletes files it was told to keep |
+| qwen3.8:27b | Avoid for checks or dreaming | No | Free, but takes about an hour to dream and hours to check |
+| glm-5.3-flash | Avoid for work item closeouts | Yes | Appends a work item's session log instead of merging it |
+| qwen3.6:35b | Avoid for all commands | No | Mishandles session and work item closeouts, and checks |
+| flint:40b-a2b | Avoid for all commands | No | Records the wrong session ID at closeout, and fails checks |
+| laguna-xs-2.1 | Avoid for all commands | No | Mishandles session and work item closeouts |
+| nemotron-3-nano:30b | Avoid for all commands | No | Mishandles session and work item closeouts |
+| gemma4:26b | Avoid for all commands | No | Reports work it hasn't done |
 
 ## Inside a mini-brain
 
