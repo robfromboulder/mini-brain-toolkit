@@ -133,6 +133,17 @@ $mini-brain-toolkit check
 Read ~/mini-brain-toolkit/SKILL.md and run check
 ```
 
+## Inside a mini-brain
+
+Most knowledge systems handle storing and retrieving knowledge, and leave its structure to you. A mini-brain comes with its structure already decided: which document each kind of fact belongs in, how a work item merges into those documents, and how a brain divides when a project holds several problems.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/inside-a-mini-brain-dark.svg">
+  <img src=".github/images/inside-a-mini-brain-light.svg" alt="Inside a mini-brain. Every fact has exactly one home: CLAUDE.md is a read index opened first, so an agent loads only the documents a question needs; SCOPE holds the problem and its goals with no solutions in it, APPROACH the chosen design and the decisions behind it, FINDINGS what building it revealed that the code doesn't show, and LOG what each session did, appended and never edited. A work item's in-flight documents live in working/, and its closeout classifies each piece: a claim proved false updates SCOPE, a changed design decision updates APPROACH, a non-obvious decision goes to FINDINGS, and anything the code now states is omitted, which is how a mini-brain shrinks. When one SCOPE can't hold a project's problem, the brain splits into lobes with the full document set each; a fact about two lobes lives in their nearest common ancestor, and siblings never reference each other.">
+</picture>
+
+The full definitions are in [MBT_PATTERN.md](MBT_PATTERN.md), and in [MBT_LOBES.md](MBT_LOBES.md) for a brain that divides into lobes.
+
 ## Choosing a model
 
 The toolkit's commands are careful, multi-step procedures, and models differ in how faithfully they follow them. These are the models we recommend, and the ones to avoid, based on the testing done so far.
@@ -163,14 +174,3 @@ Use Sol 6.1 or Astra 6.2 for any command. For checks and dreaming, reach for Ast
 | laguna-xs-2.1 | Avoid for all commands | No | Mishandles session and work item closeouts |
 | nemotron-3-nano:30b | Avoid for all commands | No | Mishandles session and work item closeouts |
 | gemma4:26b | Avoid for all commands | No | Reports work it hasn't done |
-
-## Inside a mini-brain
-
-Most knowledge systems handle storing and retrieving knowledge, and leave its structure to you. A mini-brain comes with its structure already decided: which document each kind of fact belongs in, how a work item merges into those documents, and how a brain divides when a project holds several problems.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/images/inside-a-mini-brain-dark.svg">
-  <img src=".github/images/inside-a-mini-brain-light.svg" alt="Inside a mini-brain. Every fact has exactly one home: CLAUDE.md is a read index opened first, so an agent loads only the documents a question needs; SCOPE holds the problem and its goals with no solutions in it, APPROACH the chosen design and the decisions behind it, FINDINGS what building it revealed that the code doesn't show, and LOG what each session did, appended and never edited. A work item's in-flight documents live in working/, and its closeout classifies each piece: a claim proved false updates SCOPE, a changed design decision updates APPROACH, a non-obvious decision goes to FINDINGS, and anything the code now states is omitted, which is how a mini-brain shrinks. When one SCOPE can't hold a project's problem, the brain splits into lobes with the full document set each; a fact about two lobes lives in their nearest common ancestor, and siblings never reference each other.">
-</picture>
-
-The full definitions are in [MBT_PATTERN.md](MBT_PATTERN.md), and in [MBT_LOBES.md](MBT_LOBES.md) for a brain that divides into lobes.
