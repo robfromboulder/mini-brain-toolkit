@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 336" width="800" height="336" role="img" aria-labelledby="title desc">
   <title id="title">Team curation</title>
   <desc id="desc">Three developers each research their own work item at the same time: a new feature, a bug fix, and a support case. As each work item closes out, what it learned flows up into the shared team mini-brain that every session loads.</desc>
   <style>
