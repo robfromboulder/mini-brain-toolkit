@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 306" width="800" height="306" role="img" aria-labelledby="title desc">
   <title id="title">What goes in a mini-brain</title>
   <desc id="desc">The project repo, with its code and tests, commit history, and tickets and PRs, is always treated as ground truth. A separate mini-brain repo keeps experimental results, findings, approach, and scope. A hook loads the brain into a Claude session on demand. Session and work item closeouts capture new facts and decisions back into the brain.</desc>
   <style>

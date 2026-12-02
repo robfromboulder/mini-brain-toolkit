@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" width="800" height="250" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 266" width="800" height="266" role="img" aria-labelledby="title desc">
   <title id="title">The mini-brain lifecycle</title>
   <desc id="desc">You chat with Claude in your project repo. At a stopping point, you can save what the session decided, and Claude updates the brain with what was challenged and learned. That update feeds the next session directly, and on a schedule a dream cycle also verifies, prunes, and distills the brain before it loads into the next session.</desc>
   <style>
