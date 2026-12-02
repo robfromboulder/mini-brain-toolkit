@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1102" width="800" height="1102" role="img" aria-labelledby="title desc">
   <title id="title">Inside a mini-brain</title>
-  <desc id="desc">Every fact has exactly one home. An entrypoint, CLAUDE.md, carries a read index, so an agent loads only the documents a question needs. SCOPE holds the problem and its goals with no solutions in it; APPROACH holds the chosen design and the decisions behind it; FINDINGS holds what building it revealed that the code doesn't show; LOG records what each session did, appended and never edited. Content a reasonable designer could decide otherwise goes to APPROACH, and the rest to SCOPE. A work item keeps its in-flight documents in working/, where nothing is authoritative. Its closeout classifies each piece: a claim proved false updates SCOPE, a changed design decision updates APPROACH, a non-obvious decision goes to FINDINGS, and anything the code now states is omitted. The working files then move to archive/. When one SCOPE can't state a project's problem honestly, the brain splits into lobes, each with the full document set; a fact about two lobes lives in their nearest common ancestor, and siblings never reference each other.</desc>
+  <desc id="desc">Every fact has exactly one home. An entrypoint, CLAUDE.md, carries a read index, so an agent loads only the documents a question needs. SCOPE holds the problem, its goals, and where the alternatives fall short; APPROACH holds the chosen design, argued against the next-best one; FINDINGS holds what building it revealed that the code doesn't show; LOG records what each session did, appended and never edited. Content a reasonable designer could decide otherwise goes to APPROACH, and the rest to SCOPE. A work item keeps its in-flight documents in working/, where nothing is authoritative. Its closeout classifies each piece: a claim proved false updates SCOPE, a changed design decision updates APPROACH, a lesson the code can't show goes to FINDINGS, and anything the code now states is omitted. The working files then move to archive/. When one SCOPE can't state a project's problem honestly, the brain splits into lobes, each with the full document set; a fact about two lobes lives in their nearest common ancestor, and siblings never reference each other.</desc>
   <style>
     .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #9198a1; }
@@ -37,16 +37,16 @@
   <rect class="brain" x="20" y="152" width="178" height="118" rx="12"/>
   <text class="t big" x="109" y="180" text-anchor="middle">SCOPE</text>
   <text class="mono" x="109" y="198" text-anchor="middle">STORE_SCOPE.md</text>
-  <text class="t desc muted" x="109" y="224" text-anchor="middle">the problem and its</text>
-  <text class="t desc muted" x="109" y="242" text-anchor="middle">goals, with no</text>
-  <text class="t desc muted" x="109" y="260" text-anchor="middle">solutions in it</text>
+  <text class="t desc muted" x="109" y="224" text-anchor="middle">the problem, its goals</text>
+  <text class="t desc muted" x="109" y="242" text-anchor="middle">and where alternatives</text>
+  <text class="t desc muted" x="109" y="260" text-anchor="middle">fall short</text>
 
   <rect class="brain" x="214" y="152" width="178" height="118" rx="12"/>
   <text class="t big" x="303" y="180" text-anchor="middle">APPROACH</text>
   <text class="mono" x="303" y="198" text-anchor="middle">STORE_APPROACH.md</text>
-  <text class="t desc muted" x="303" y="224" text-anchor="middle">the chosen design</text>
-  <text class="t desc muted" x="303" y="242" text-anchor="middle">and the decisions</text>
-  <text class="t desc muted" x="303" y="260" text-anchor="middle">behind it</text>
+  <text class="t desc muted" x="303" y="224" text-anchor="middle">the chosen design,</text>
+  <text class="t desc muted" x="303" y="242" text-anchor="middle">argued against the</text>
+  <text class="t desc muted" x="303" y="260" text-anchor="middle">next-best one</text>
 
   <rect class="brain" x="408" y="152" width="178" height="118" rx="12"/>
   <text class="t big" x="497" y="180" text-anchor="middle">FINDINGS</text>
@@ -108,7 +108,7 @@
 
   <rect class="brain" x="476" y="544" width="304" height="40" rx="10"/>
   <text class="t name" x="492" y="569">FINDINGS</text>
-  <text class="t desc muted" x="590" y="569">a non-obvious decision</text>
+  <text class="t desc muted" x="590" y="569">a lesson the code can't show</text>
 
   <rect class="card" stroke-dasharray="5 4" x="476" y="596" width="304" height="40" rx="10"/>
   <text class="t name muted" x="492" y="621">omitted</text>

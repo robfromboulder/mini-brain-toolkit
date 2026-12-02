@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 306" width="800" height="306" role="img" aria-labelledby="title desc">
   <title id="title">What goes in a mini-brain</title>
-  <desc id="desc">The project repo, with its code and tests, commit history, and tickets and PRs, is always treated as ground truth. A separate mini-brain repo keeps experimental results, findings, approach, and scope. A hook loads the brain into a Claude session on demand. Session and work item closeouts capture new facts and decisions back into the brain.</desc>
+  <desc id="desc">The project repo, with its code and tests, commit history, and tickets and PRs, is always treated as ground truth. A separate mini-brain repo keeps scope, approach, findings, and a log. A hook loads the brain into a Claude session on demand. Session and work item closeouts capture new facts and decisions back into the brain.</desc>
   <style>
     .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
     .muted { fill: #59636e; }
@@ -36,17 +36,17 @@
   <text class="t h" x="514" y="56">Mini-brain repo 🧠</text>
   <text class="t sub accent" x="514" y="78">keeps only what the code can’t say</text>
   <circle class="bdot" cx="520" cy="107" r="4"/>
-  <text class="t name" x="534" y="112">Experimental results</text>
-  <text class="t desc muted" x="534" y="130">what worked, what didn’t</text>
+  <text class="t name" x="534" y="112">Scope</text>
+  <text class="t desc muted" x="534" y="130">where the alternatives fall short</text>
   <circle class="bdot" cx="520" cy="147" r="4"/>
-  <text class="t name" x="534" y="152">Findings</text>
-  <text class="t desc muted" x="534" y="170">tradeoffs and final decisions</text>
+  <text class="t name" x="534" y="152">Approach</text>
+  <text class="t desc muted" x="534" y="170">why the design beats the next best</text>
   <circle class="bdot" cx="520" cy="187" r="4"/>
-  <text class="t name" x="534" y="192">Approach</text>
-  <text class="t desc muted" x="534" y="210">how the solution is framed</text>
+  <text class="t name" x="534" y="192">Findings</text>
+  <text class="t desc muted" x="534" y="210">what building it revealed</text>
   <circle class="bdot" cx="520" cy="227" r="4"/>
-  <text class="t name" x="534" y="232">Scope</text>
-  <text class="t desc muted" x="534" y="250">what inspires the work</text>
+  <text class="t name" x="534" y="232">Log</text>
+  <text class="t desc muted" x="534" y="250">what was tried, and why</text>
 
   <!-- Hook between repos -->
   <path class="hook" stroke-dasharray="0.1 6" stroke-linecap="round" d="M486 88 H322"/>
