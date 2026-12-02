@@ -35,18 +35,18 @@ A mini-brain only captures knowledge about your software project that **can't be
   <img src=".github/images/what-goes-where-light.svg" alt="A project repo of code and tests, commit history, and tickets and PRs is always treated as ground truth; a separate mini-brain repo holds experimental results, findings, approach, and scope, loaded into sessions on demand by a hook, with session and work item closeouts capturing new facts and decisions back into it">
 </picture>
 
-**Mini-brains are self-improving.** On a schedule, a mini-brain dreams: verifying its claims against the code, pruning what's become derivable, and doing follow-on research. The brain stays small enough to read completely, and curious about what it doesn't know. Each dream cycle re-evaluates drift between the codebase, the mini-brain, and the tools and platforms they depend on.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/images/lifecycle-dark.svg">
-  <img src=".github/images/lifecycle-light.svg" alt="Lifecycle: chat with Claude, optionally close out so Claude updates the brain with what was learned, which feeds the next session directly, while a scheduled dream cycle verifies, prunes, and distills the brain">
-</picture>
-
 **Mini-brains are built for software teams.** Each feature, bug fix, or support case can be a *work item* with its own working notes, so several teammates can research at once without stepping on each other. When a work item closes out, what it learned is folded into the team's shared knowledge through a PR, reviewable like any other code. A mini-brain is just Markdown files in a dedicated git repo alongside your project repos, and teammates and their agents all work from the same brain.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/images/team-curation-dark.svg">
   <img src=".github/images/team-curation-light.svg" alt="Three developers each research their own work item at the same time, a new feature, a bug fix, and a support case; as each work item closes out, what it learned flows up into the shared team mini-brain that every session loads">
+</picture>
+
+**Mini-brains are self-improving.** On a schedule, a mini-brain dreams: verifying its claims against the code, pruning what's become derivable, and doing follow-on research. The brain stays small enough to read completely, and curious about what it doesn't know. Each dream cycle re-evaluates drift between the codebase, the mini-brain, and the tools and platforms they depend on.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/lifecycle-dark.svg">
+  <img src=".github/images/lifecycle-light.svg" alt="Lifecycle: chat with Claude, optionally close out so Claude updates the brain with what was learned, which feeds the next session directly, while a scheduled dream cycle verifies, prunes, and distills the brain">
 </picture>
 
 ## Installing the toolkit
