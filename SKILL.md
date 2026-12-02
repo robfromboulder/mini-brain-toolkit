@@ -1,6 +1,6 @@
 ---
 name: mini-brain-toolkit
-description: Create a new mini-brain for a project, or check an existing mini-brain against the pattern.
+description: Create or check a mini-brain, long-term project memory for AI coding agents, curated as Markdown in a git repo beside your codebase.
 argument-hint: create | check
 disable-model-invocation: true
 ---

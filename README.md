@@ -4,18 +4,20 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-green.svg)](https://github.com/robfromboulder/mini-brain-toolkit/blob/main/CONTRIBUTING.md)
 [![License](https://img.shields.io/github/license/robfromboulder/mini-brain-toolkit)](https://github.com/robfromboulder/mini-brain-toolkit/blob/main/LICENSE)
 
-Using a **mini-brain** with your codebase helps you iterate and triage faster, and gives your coding agent better context to make changes autonomously. This free toolkit provides skills for creating and checking mini-brains.
+A **mini-brain** is long-term project memory for AI coding agents, kept as a few curated Markdown files in a git repo beside your codebase. This free toolkit provides skills for Claude Code, Codex and OpenCode that create and check mini-brains.
 
 Contents:
 
-* [What is a mini-brain?](#what-is-a-mini-brain)
+* [Why use a mini-brain?](#why-use-a-mini-brain)
 * [Installing the toolkit](#installing-the-toolkit)
 * [Creating a mini-brain](#creating-a-mini-brain)
 * [Checking a mini-brain](#checking-a-mini-brain)
 * [Choosing a model](#choosing-a-model)
 * [Inside a mini-brain](#inside-a-mini-brain)
 
-## What is a mini-brain?
+## Why use a mini-brain?
+
+Using a mini-brain with your codebase helps you iterate and triage faster, and gives your coding agent better context to make changes autonomously.
 
 There are many good tools for giving AI agents memory and context, but too many merely accumulate. Every interaction adds to the knowledge store or "second brain", and this grows and drifts over time.
 
