@@ -81,6 +81,9 @@ d=~/mini-brain-toolkit; if [ -d "$d" ]; then git -C "$d" fetch -q --tags; else g
 
 The `create` command helps seed a new mini-brain, whether you're starting a brand new project or adding a mini-brain to an existing codebase. It asks a few questions, configures knowledge files in a dedicated repo for the mini-brain, and hooks the brain into your project repos.
 
+> [!TIP]
+> The easiest way to start a mini-brain is to just talk to your coding agent about the basic idea, without worrying about how anything will be written down. Chat about the problem you're trying to solve, the solutions that already exist, and their tradeoffs. Then run `create` in that same session. Your agent already has the whole conversation in hand, so it can do the mapping between what you discussed and what the mini-brain stores.
+
 **Claude Code**
 
 ```
@@ -108,6 +111,9 @@ Read ~/mini-brain-toolkit/SKILL.md and run create
 ## Checking a mini-brain
 
 The `check` command evaluates your mini-brain and suggests how to improve its structure and function. It asks which brains to check, then walks you through the recommendations it finds. It also brings the brain's procedures up to date with the installed toolkit, so updating the toolkit and running `check` is the whole upgrade.
+
+> [!TIP]
+> You don't need to run `check` all the time. Run it whenever you upgrade the toolkit, and after your project changes direction in a big way. Use dream cycles for routine upkeep and a healthy brain.
 
 **Claude Code**
 
