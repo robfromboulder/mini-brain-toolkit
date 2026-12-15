@@ -164,19 +164,32 @@ Use Sol 6.1 or Astra 6.2 for any command. For checks and dreaming, reach for Ast
 
 **Other models**
 
-| Model | Recommendation | Hosted | Tradeoffs |
-|---|---|---|---|
-| deepseek-v4.1-flash | Use for any command | Yes | By far the cheapest hosted model |
-| kimi-k3 | Use for any command | Yes | Handled every command without a slip |
-| glm-5.3 | Use for any command | Yes | The pick among GLM models|
-| gemini-4-carbon | Use for any command | Yes | The pick among Gemini models; the slowest hosted model, and its output occasionally breaks down partway through a check |
-| inkling-2-mini:26b-a5b-nvfp4 | Avoid for checks | No | Free, and quick enough for everyday commands, but unreliable when checking or upgrading a brain |
-| gemini-3.7-flash | Avoid for checks | Yes | Sometimes reverts or deletes files it was told to keep |
-| gemini-3.8-flash | Avoid for checks | Yes | Sometimes reverts or deletes files it was told to keep |
-| qwen3.8:27b | Avoid for checks or dreaming | No | Free, but takes about an hour to dream and hours to check |
-| glm-5.3-flash | Avoid for work item closeouts | Yes | Appends a work item's session log instead of merging it |
-| qwen3.6:35b | Avoid for all commands | No | Mishandles session and work item closeouts, and checks |
-| flint:40b-a2b | Avoid for all commands | No | Records the wrong session ID at closeout, and fails checks |
-| laguna-xs-2.1 | Avoid for all commands | No | Mishandles session and work item closeouts |
-| nemotron-3-nano:30b | Avoid for all commands | No | Mishandles session and work item closeouts |
-| gemma4:26b | Avoid for all commands | No | Reports work it hasn't done |
+| Model | Location | Session closeouts? | Work item closeouts? | Dreaming? | Checks? |
+|---|---|:---:|:---:|:---:|:---:|
+| deepseek-v4.1-flash[^1] | Hosted | ✅ | ✅ | ✅ | ✅ |
+| kimi-k3 | Hosted | ✅ | ✅ | ✅ | ✅ |
+| glm-5.3[^2] | Hosted | ✅ | ✅ | ✅ | ✅ |
+| gemini-4-carbon[^3] | Hosted | ✅ | ✅ | ✅ | ✅ |
+| inkling-2-mini:26b-a5b-nvfp4[^4] | Local | ✅ | ✅ | ✅ |  |
+| gemini-3.7-flash[^5] | Hosted | ✅ | ✅ | ✅ |  |
+| gemini-3.8-flash[^5] | Hosted | ✅ | ✅ | ✅ |  |
+| qwen3.8:27b[^6] | Local | ✅ | ✅ |  |  |
+| glm-5.3-flash[^7] | Hosted | ✅ |  | ✅ | ✅ |
+| qwen3.6:35b[^8] | Local |  |  |  |  |
+| flint:40b-a2b[^9] | Local |  |  |  |  |
+| laguna-xs-2.1[^10] | Local |  |  |  |  |
+| nemotron-3-nano:30b[^11] | Local |  |  |  |  |
+| gemma4:26b[^12] | Local |  |  |  |  |
+
+[^1]: By far the cheapest hosted model.
+[^2]: The pick among GLM models.
+[^3]: The pick among Gemini models, but the slowest hosted model, and its output occasionally breaks down partway through a check.
+[^4]: Quick enough for everyday commands, but unreliable when checking or upgrading a brain.
+[^5]: Sometimes reverts or deletes files it was told to keep.
+[^6]: Takes about an hour to dream and hours to check.
+[^7]: Appends a work item's session log instead of merging it.
+[^8]: Mishandles session and work item closeouts, and checks.
+[^9]: Records the wrong session ID at closeout, and fails checks.
+[^10]: Mishandles session and work item closeouts.
+[^11]: Mishandles session and work item closeouts.
+[^12]: Reports work it hasn't done.
